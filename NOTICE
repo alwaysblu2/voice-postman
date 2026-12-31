@@ -1,0 +1,23 @@
+Voice Postman (음성우체부)
+Free AI Ajae Workshop (무료AI 아재공방)
+
+This project is based on and derived from SpeakGPT by AndraxDev
+(https://github.com/AndraxDev/speak-gpt), which is licensed under the
+Apache License, Version 2.0.
+
+Portions originating from SpeakGPT, including retained package names,
+resources, and copyright notices, remain subject to the Apache License,
+Version 2.0. The full Apache License 2.0 text is included in
+LICENSE-APACHE-2.0.txt.
+
+New Voice Postman code, modifications, and the combined distribution are
+offered under the GNU General Public License, Version 3. The full GPL-3.0
+text is included in LICENSE.
+
+Copyright notices retained in individual files, including the launcher icon
+resource notice for Dmytro Ostapenko and the Gradle wrapper notices, must be
+preserved when redistributing those files.
+
+No trademark rights are granted by this notice. Names of third-party AI
+services and apps are used only to describe compatibility and user-selected
+destinations.
