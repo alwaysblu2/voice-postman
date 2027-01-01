@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 항목을 구분하는 색 박스 배경색. -->
+    <color name="ch_box_blue">#E3F2FD</color>
+    <color name="ch_box_green">#E8F5E9</color>
+    <color name="ch_box_orange">#FFF3E0</color>
+    <color name="ch_box_purple">#F3E5F5</color>
+    <color name="ch_box_gray">#ECEFF1</color>
+    <color name="ch_text_dark">#212121</color>
+</resources>

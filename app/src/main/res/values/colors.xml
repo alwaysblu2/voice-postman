@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#ff000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#ffffffff</color>
+    <color name="accent_100">#dfdded</color>
+    <color name="accent_250">#cac1de</color>
+    <color name="accent_300">#EAD9FF</color>
+    <color name="accent_500">#302936</color>
+    <color name="accent_900">#27222D</color>
+    <color name="window_background">#fdfbff</color>
+    <color name="text_title">#FF000000</color>
+    <color name="text_subtitle">#AA000000</color>
+    <color name="text_hint">#000000</color>
+</resources>

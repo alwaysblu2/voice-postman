@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_hub_brand">무료AI 아재공방</string>
+    <string name="chat_hub_title">채팅방</string>
+    <string name="chat_hub_agent_prompt">담당 AI 선택</string>
+    <string name="chat_hub_instruction_hint">팀장 지시를 입력하세요</string>
+    <string name="chat_hub_send">전송</string>
+    <string name="chat_hub_conversation">대화</string>
+    <string name="chat_hub_reports">보고 목록</string>
+    <string name="chat_hub_preparing">작업 준비 중…</string>
+    <string name="chat_hub_ready">자기야 준비됨</string>
+    <string name="chat_hub_no_agent">수신 가능한 AI가 없습니다</string>
+    <string name="chat_hub_empty_instruction">지시를 입력하세요</string>
+    <string name="chat_hub_sent">전달됨</string>
+    <string name="chat_hub_send_failed">전달 실패</string>
+    <string name="chat_hub_task_created">작업 생성: %1$s</string>
+    <string name="chat_hub_participants">팀장 자기야(Muse) · 사용자</string>
+    <string name="chat_hub_ai_manage">AI 관리</string>
+    <string name="chat_hub_manage_prompt">관리할 AI 선택</string>
+    <string name="chat_hub_toggle">끄기/켜기</string>
+    <string name="chat_hub_disable">끄기</string>
+    <string name="chat_hub_enable">켜기</string>
+    <string name="chat_hub_new_agent_name_hint">새 AI 이름</string>
+    <string name="chat_hub_new_agent_role_hint">새 AI 역할</string>
+    <string name="chat_hub_add_agent">AI 추가</string>
+    <string name="chat_hub_agent_added">AI를 추가했습니다: %1$s</string>
+    <string name="chat_hub_agent_disabled">AI를 껐습니다</string>
+    <string name="chat_hub_agent_enabled">AI를 켰습니다</string>
+    <string name="chat_hub_agent_toggle_failed">상태를 바꾸지 못했습니다</string>
+    <string name="chat_hub_agent_off">꺼짐</string>
+    <string name="chat_hub_approvals">승인 요청</string>
+    <string name="chat_hub_approval_action_prompt">위험 작업 종류</string>
+    <string name="chat_hub_request_approval">승인 요청 보내기</string>
+    <string name="chat_hub_approve">승인</string>
+    <string name="chat_hub_reject">거절</string>
+    <string name="chat_hub_approval_requested">승인 요청을 만들었습니다</string>
+    <string name="chat_hub_approval_detail_required">승인 요청 내용을 입력하세요</string>
+    <string name="chat_hub_notification_channel">승인 요청</string>
+    <string name="chat_hub_notification_title">승인 요청</string>
+    <string name="chat_hub_pc_on">PC: 켜짐</string>
+    <string name="chat_hub_pc_off">PC: 꺼짐</string>
+    <string name="chat_hub_pc_pending">PC 대기 중</string>
+    <string name="chat_hub_pc_pending_count">PC 대기 중: %1$d건</string>
+    <string name="chat_hub_accessibility_label">AI 앱 전달</string>
+    <string name="chat_hub_accessibility_desc">채팅방 지시를 담당 AI 앱 입력창에 넣고 전송합니다.</string>
+    <string name="chat_hub_app_prompt">연결할 앱 선택</string>
+    <string name="chat_hub_app_search_hint">앱 이름으로 검색해 추가</string>
+    <string name="chat_hub_app_none">연결 안 함</string>
+    <string name="chat_hub_bind_app">앱 연결</string>
+    <string name="chat_hub_app_bound">앱을 연결했습니다</string>
+    <string name="chat_hub_app_unbound">앱 연결을 해제했습니다</string>
+    <string name="chat_hub_app_grid_hint">위에서 AI를 고르고 앱 아이콘을 누르면 연결됩니다</string>
+    <string name="chat_hub_hide_app">앱 숨기기</string>
+    <string name="chat_hub_app_icon_desc">앱 아이콘</string>
+    <string name="chat_hub_app_added">앱을 추가했습니다</string>
+    <string name="chat_hub_no_manage_agent">먼저 위에서 관리할 AI를 선택하세요</string>
+    <string name="chat_hub_agent_search_hint">담당 AI 이름 검색</string>
+    <string name="chat_hub_agent_pick_hint">AI를 눌러 담당 선택 · 여러 개 선택 가능</string>
+
+    <!-- 메인 화면(상단 3박스 · 입력 · 지시 제목 · 작업 중 팀원 · 설정) -->
+    <string name="chat_hub_pick_recipient">받을 AI 선택</string>
+    <string name="chat_hub_empty_value">empty</string>
+    <string name="chat_hub_instruction_title">지시 제목</string>
+    <string name="chat_hub_working_members">작업 중 팀원</string>
+    <string name="chat_hub_none">없음</string>
+    <string name="chat_hub_need_recipient">받을 AI를 먼저 고르세요</string>
+    <string name="chat_hub_no_recipient">보낼 팀원 없음 · 먼저 설정에서 팀장·팀원을 뽑으세요</string>
+    <string name="chat_hub_settings">설정</string>
+
+    <!-- 설정 화면(팀장 · 팀원) -->
+    <string name="chat_hub_settings_title">설정 · 팀장/팀원</string>
+    <string name="chat_hub_pick_leader">팀장 선택</string>
+    <string name="chat_hub_current_leader">현재 팀장</string>
+    <string name="chat_hub_pick_member">팀원 선택</string>
+    <string name="chat_hub_current_member">현재 팀원</string>
+    <string name="chat_hub_member_search_hint">AI 이름 검색</string>
+    <string name="chat_hub_settings_guide">먼저 위에서 팀장과 팀원을 뽑으세요. 고른 앱 이름이 곧 팀장·팀원 이름입니다.</string>
+    <string name="chat_hub_close">닫기</string>
+</resources>

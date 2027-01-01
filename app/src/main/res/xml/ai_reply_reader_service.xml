@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- packageNames is pinned to VoicePost itself from the very first moment.
+     AiReplyReaderService changes it to the single target AI app only while waiting
+     for a reply (never null / all apps), and returns to this value afterwards. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowContentChanged|typeWindowStateChanged|typeWindowsChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows|flagReportViewIds"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:description="@string/ai_post_accessibility_desc"
+    android:notificationTimeout="300"
+    android:packageNames="com.achim.voicepost" />

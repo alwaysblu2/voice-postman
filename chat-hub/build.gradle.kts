@@ -1,0 +1,18 @@
+plugins {
+    id("com.android.library")
+}
+
+android {
+    namespace = "com.achim.chathub"
+    compileSdk = 35
+    defaultConfig { minSdk = 28 }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
+    implementation("androidx.appcompat:appcompat:1.7.0")
+}

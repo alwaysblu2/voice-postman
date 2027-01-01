@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 대기 중이 아닐 때는 이 앱 패키지만 감시한다. 전달 중에는
+     ChatDeliveryService.applyPackageFilter()가 대상 AI 앱 하나로 바꾼다.
+     packageNames를 null(전체 앱)로 두지 않는다. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowContentChanged|typeWindowStateChanged|typeWindowsChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows|flagReportViewIds"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:description="@string/chat_hub_accessibility_desc"
+    android:notificationTimeout="300"
+    android:packageNames="com.achim.chathub.devicetest" />
