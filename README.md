@@ -1,5 +1,33 @@
 # 음성우체부 (Voice Postman)
 
+**말로 AI 비서 앱에 메시지를 전달하고, 답변을 음성으로 읽어 주는 안드로이드 앱** — 무료 · 광고 없음
+
+사용자가 말한 내용을 지정한 AI 앱(메타 AI, 피클, 네이버, 코파일럿 등)으로 보내고, 그 앱의 답변을 다시 소리로 읽어 주는 **음성 전달 앱**입니다. 판단하거나 요약하는 AI가 아니라, 여러 AI 앱 사이를 말로 오가게 돕는 도구입니다.
+
+- **제작**: 무료AI 아재공방 — 무료AI를 이용하여 만드는 제작자
+- **현재 상태**: **ver13 개발 중** (정식 출시 전)
+- **지원**: Android 9(API 28) 이상
+
+## 작동 영상
+
+▶ [음성우체부 작동 영상 보기 (demo.mp4)](demo.mp4)
+
+## 다운로드와 문서
+
+| 항목 | 안내 |
+| --- | --- |
+| 현재 버전 | **ver13 개발 중** — 안정판·정식 출시 전 |
+| APK 다운로드 | **준비 중** — 추후 GitHub Releases에 업로드 예정 (`https://github.com/alwaysblu2/voice-postman/releases`) |
+| 설치·사용 설명서 | [INSTALL_GUIDE.md](INSTALL_GUIDE.md) — APK 설치, Play 프로텍트, 제한된 설정, 접근성, 권한 이유, 블루투스, AI 앱과 부를 이름, "보내줘" 전송, 답변 듣기, 현재 한계 |
+| 문제 제보 | [GitHub Issues](https://github.com/alwaysblu2/voice-postman/issues) |
+| 라이선스 | 새 코드·결합 배포본 GPL-3.0 ([LICENSE](LICENSE)), SpeakGPT에서 온 부분 Apache-2.0 ([LICENSE-APACHE-2.0.txt](LICENSE-APACHE-2.0.txt)), 출처 안내 [NOTICE](NOTICE) |
+
+> 아직 정식 APK는 공개되지 않았습니다. GitHub Actions 워크플로(`.github/workflows/build.yml`)가 만드는 디버그 APK는 개발·시험용이며 정식 배포 서명이 아닙니다.
+
+---
+
+## ver13 소스 안내
+
 말한 내용을 사용자가 지정한 AI 앱으로 보내고, 그 AI 앱의 답변을 소리로 읽어 주는 안드로이드 앱입니다. 새로운 AI 챗봇이 아니라, 여러 AI 앱 사이를 음성으로 오가게 돕는 전달 도구입니다.
 
 > 현재 소스는 실험·개발 중인 ver13 기준입니다. 기본 이름에 `피클`, `자기야` 같은 애칭이 들어 있는 것은 발음이 서로 헷갈리지 않게 구분하려고 넣은 실험용 기본값이며, 사용자가 설정에서 바꿀 수 있습니다.
